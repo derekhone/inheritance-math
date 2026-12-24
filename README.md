@@ -1,5 +1,8 @@
 > **Repository Role:** Research Library (Alpha) — Inheritance Math Framework (IMF) Python Library + Whitepaper · Part of the [Remnant Fieldworks](https://remnantfieldworks.com) research and product ecosystem
 
+> **Reuse terms · December 24, 2026**
+> New RF-owned material after the [previous revision](https://github.com/derekhone/inheritance-math/tree/06b62728c6a4bae58fe48b8bb3de08895ddf8b0e) is reserved for reading and citation unless separately licensed or permitted by law. Earlier licenses remain in force for the material they cover. See [LICENSE](LICENSE).
+
 **Where this fits:** This repository is part of the Coherent Inheritance Framework (CIF) open-science program at Remnant Fieldworks. CIF investigates coherence dynamics across inheritance boundaries using preregistered, evidence-constrained methodology. This repository provides the Inheritance Math Framework (IMF) Python library and whitepaper for modeling what survives when knowledge, authority, and meaning cross a system boundary. For the commercial product, see [ExecutionProof](https://executionproof.io).
 
 ---
@@ -182,4 +185,4 @@ pytest
 
 ## License
 
-MIT © 2026 Remnant Fieldworks Inc.
+Earlier Python package metadata and this README identified MIT. The prior license file and citation identified CC BY 4.0. Both notices retain their original scope. The [license notice](LICENSE) distinguishes earlier releases from new RF-owned material.

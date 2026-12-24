@@ -8,7 +8,7 @@ version = "0.1.0a1"
 description = "Coherent Inheritance Framework (CIF) — a mathematical modeling library for how knowledge, authority, constraints, and meaning survive transmission across system boundaries."
 readme = "README.md"
 requires-python = ">=3.9"
-license = { text = "MIT" }
+license = { file = "LICENSE" }
 authors = [
     { name = "Derek Hone", email = "derek@executionproof.io" },
 ]
@@ -29,7 +29,6 @@ classifiers = [
     "Development Status :: 3 - Alpha",
     "Intended Audience :: Science/Research",
     "Intended Audience :: Developers",
-    "License :: OSI Approved :: MIT License",
     "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.9",
